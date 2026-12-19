@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0016-3sum-closest) |
 | [0033-search-in-rotated-sorted-array](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0033-search-in-rotated-sorted-array) |
 | [0035-search-insert-position](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0039-combination-sum) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0016-3sum-closest) |
 | [0056-merge-intervals](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0455-assign-cookies) |
 | [0646-maximum-length-of-pair-chain](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0646-maximum-length-of-pair-chain) |
@@ -261,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0015-3sum) |
+| [0016-3sum-closest](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0016-3sum-closest) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0455-assign-cookies) |
