@@ -244,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 ## Divide and Conquer
 |  |
@@ -270,6 +271,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0005-longest-palindromic-substring) |
 | [0015-3sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0016-3sum-closest) |
+| [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0189-rotate-array) |
 | [0455-assign-cookies](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0455-assign-cookies) |
@@ -297,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
+| [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0496-next-greater-element-i) |
@@ -467,4 +470,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
