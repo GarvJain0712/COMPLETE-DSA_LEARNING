@@ -221,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0005-longest-palindromic-substring) |
+| [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0115-distinct-subsequences) |
 | [0227-basic-calculator-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0227-basic-calculator-ii) |
 | [0402-remove-k-digits](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0402-remove-k-digits) |
@@ -295,6 +296,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0496-next-greater-element-i) |
@@ -386,6 +388,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0209-minimum-size-subarray-sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0209-minimum-size-subarray-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
 | [0904-fruit-into-baskets](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0904-fruit-into-baskets) |
