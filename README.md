@@ -277,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0455-assign-cookies) |
 | [0647-palindromic-substrings](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0647-palindromic-substrings) |
@@ -304,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0496-next-greater-element-i) |
@@ -348,6 +350,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0189-rotate-array) |
+| [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
 | [0227-basic-calculator-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0227-basic-calculator-ii) |
 | [0486-predict-the-winner](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0486-predict-the-winner) |
 | [0523-continuous-subarray-sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0523-continuous-subarray-sum) |
@@ -478,6 +481,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
+| [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
 | [0287-find-the-duplicate-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
