@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0039-combination-sum) |
 | [0051-n-queens](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0055-jump-game) |
 | [0056-merge-intervals](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0056-merge-intervals) |
 | [0078-subsets](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0078-subsets) |
@@ -252,6 +253,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0918-maximum-sum-circular-subarray](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0918-maximum-sum-circular-subarray) |
 ## Binary Search Tree
@@ -332,6 +334,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0115-distinct-subsequences) |
