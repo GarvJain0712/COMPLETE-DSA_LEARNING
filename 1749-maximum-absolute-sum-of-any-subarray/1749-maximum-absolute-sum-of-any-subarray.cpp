@@ -1,26 +1,22 @@
 class Solution {
 public:
     int maxAbsoluteSum(vector<int>& nums) {
-        int currmax=0;
-        int maxsum=0;
-        int currmin=0;
-        int minsum=0;
-        for(int i=0;i<nums.size();i++)
-        {
-            currmax+=nums[i];
-            if(currmax<0)
-            {
-                currmax=0;
-            }
-            maxsum=max(maxsum,currmax);
+       int maxending=nums[0];
+       int minending=nums[0];
+       int ans=abs(nums[0]);
 
-            currmin+=nums[i];
-            if(currmin>0)
-            {
-                currmin=0;
-            }
-            minsum=min(minsum,currmin);
-        }
-        return max(maxsum,abs(minsum));
+       for (int i=1;i<nums.size();i++)
+       {
+            int v1=maxending+nums[i];
+            int v2=nums[i];
+
+            int v3=minending+nums[i];
+            int v4=nums[i];
+
+            maxending=max(v1,v2);
+            minending=min(v3,v4);
+            ans=max(ans,max(abs(minending),abs(maxending)));
+       }
+       return ans;
     }
 };
