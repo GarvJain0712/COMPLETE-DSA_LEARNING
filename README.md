@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [0918-maximum-sum-circular-subarray](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0918-maximum-sum-circular-subarray) |
 | [2073-time-needed-to-buy-tickets](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/2073-time-needed-to-buy-tickets) |
 ## Simulation
@@ -239,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0115-distinct-subsequences) |
 | [0227-basic-calculator-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0227-basic-calculator-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
@@ -323,6 +325,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
+| [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
 | [0496-next-greater-element-i](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0496-next-greater-element-i) |
@@ -479,6 +482,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [2029-stone-game-ix](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/2029-stone-game-ix) |
 | [3720-lexicographically-smallest-permutation-greater-than-target](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/3720-lexicographically-smallest-permutation-greater-than-target) |
 ## Nim Game
