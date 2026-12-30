@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0115-distinct-subsequences](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0115-distinct-subsequences) |
 | [0227-basic-calculator-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0227-basic-calculator-ii) |
+| [0383-ransom-note](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [0402-remove-k-digits](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0402-remove-k-digits) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0076-minimum-window-substring) |
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
 | [0202-happy-number](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0202-happy-number) |
+| [0383-ransom-note](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0409-longest-palindrome) |
 | [0424-longest-repeating-character-replacement](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0424-longest-repeating-character-replacement) |
@@ -484,6 +486,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0383-ransom-note](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/1189-maximum-number-of-balloons) |
 | [2029-stone-game-ix](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/2029-stone-game-ix) |
