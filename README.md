@@ -265,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0024-swap-nodes-in-pairs) |
+| [0025-reverse-nodes-in-k-group](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0025-reverse-nodes-in-k-group) |
 | [0092-reverse-linked-list-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0092-reverse-linked-list-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0142-linked-list-cycle-ii](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0142-linked-list-cycle-ii) |
@@ -456,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0024-swap-nodes-in-pairs) |
+| [0025-reverse-nodes-in-k-group](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0025-reverse-nodes-in-k-group) |
 | [0486-predict-the-winner](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/0486-predict-the-winner) |
 | [3483-unique-3-digit-even-numbers](https://github.com/GarvJain0712/COMPLETE-DSA_LEARNING/tree/master/3483-unique-3-digit-even-numbers) |
 ## Minimax
