@@ -1,33 +1,36 @@
 class Solution {
 public:
-bool check(int k , int h , vector<int > piles)
+long long helper(vector<int>& piles, int speed)
 {
-    long long hr=0;
-
-    for(int pile : piles )
+    long long h=0;
+    for(int i=0;i<piles.size();i++)
     {
-        hr+=(pile+k-1)/k;
+        h=h+piles[i]/speed;
+        if(piles[i]%speed!=0)
+        {
+            h++;
+        }
     }
-
-    return hr<=h;
+    return h;
 }
     int minEatingSpeed(vector<int>& piles, int h) {
         int low =1;
-        int high = * max_element(piles.begin(), piles.end());
-
-        while(low <high)
+        int high = *max_element(piles.begin(), piles.end());
+        int res=-1;
+        while(low <=high)
         {
-            int mid = low + (high -low )/2;
-
-            if(check(mid,h , piles))
+            int guess=(low+high)/2;
+            long long hour=helper(piles,guess);
+            if(hour>h)
             {
-                high=mid;
+                low=guess+1;
             }
             else
             {
-                low=mid+1;
+                res=guess;
+                high=guess-1;
             }
         }
-        return low;
+        return res;
     }
 };
